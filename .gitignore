@@ -1,0 +1,12 @@
+# Installers / binaries belong as GitHub *Release assets*, never committed to git.
+*.exe
+*.msi
+*.zip
+*.nsis.zip
+*.dmg
+*.AppImage
+*.deb
+*.sig
+
+# But DO allow the updater manifest if you ever choose to commit it.
+!latest.json
